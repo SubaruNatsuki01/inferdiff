@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inferdiff"
+version = "0.1.0"
+description = "Check whether an optimized LLM inference stack still gives the same answers as a reference."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "SubaruNatsuki01" }]
+keywords = ["llm", "inference", "quantization", "evaluation", "regression-testing", "vllm", "transformers"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = ["numpy", "torch", "transformers", "safetensors"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+vllm = ["vllm"]
+
+[project.urls]
+Homepage = "https://github.com/SubaruNatsuki01/inferdiff"
+Issues = "https://github.com/SubaruNatsuki01/inferdiff/issues"
+
+[project.scripts]
+inferdiff = "inferdiff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
