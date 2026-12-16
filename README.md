@@ -1,5 +1,6 @@
 # inferdiff
 
+[![tests](https://github.com/SubaruNatsuki01/inferdiff/actions/workflows/tests.yml/badge.svg)](https://github.com/SubaruNatsuki01/inferdiff/actions/workflows/tests.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 **Did making your LLM inference faster make the model worse?**
